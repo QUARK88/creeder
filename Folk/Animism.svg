@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="384"
+   height="384"
+   viewBox="0 0 384 384"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="Animism.svg"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="namedview2"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     showgrid="true"
+     inkscape:zoom="2.2864583"
+     inkscape:cx="192"
+     inkscape:cy="157.01139"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2">
+    <inkscape:grid
+       id="grid2"
+       units="px"
+       originx="0"
+       originy="0"
+       spacingx="1"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="16"
+       dotted="false"
+       gridanglex="30"
+       gridanglez="30"
+       visible="true" />
+  </sodipodi:namedview>
+  <rect
+     width="384"
+     height="384"
+     fill="#ffffff"
+     id="rect1" />
+  <rect
+     y="288"
+     width="384"
+     height="96"
+     fill="#814632"
+     id="rect2" />
+  <text
+     font-family="Gobold Bold"
+     font-weight="bold"
+     font-size="48"
+     fill="#ffffff"
+     text-anchor="middle"
+     dominant-baseline="middle"
+     id="text2"><tspan
+       x="192"
+       y="336"
+       id="tspan2">Animism</tspan></text>
+  <path
+     id="path2"
+     style="color:#000000;fill:#814632;stroke-linejoin:bevel;stroke-miterlimit:128;-inkscape-stroke:none;fill-opacity:1"
+     d="M 184 16 L 184 32.572266 A 112 112 0 0 0 80.572266 136 L 64 136 L 64 152 L 80.572266 152 A 112 112 0 0 0 184 255.42773 L 184 272 L 200 272 L 200 255.42773 A 112 112 0 0 0 303.42773 152 L 320 152 L 320 136 L 303.67969 136 A 112 112 0 0 0 200 32.320312 L 200 16 L 184 16 z M 200 48.369141 A 96 96 0 0 1 287.63086 136 L 200 136 L 200 48.369141 z M 184 48.628906 L 184 136 L 96.628906 136 A 96 96 0 0 1 184 48.628906 z M 152 88 A 16 16 0 0 0 136 104 A 16 16 0 0 0 152 120 A 16 16 0 0 0 168 104 A 16 16 0 0 0 152 88 z M 232 88 A 16 16 0 0 0 216 104 A 16 16 0 0 0 232 120 A 16 16 0 0 0 248 104 A 16 16 0 0 0 232 88 z M 96.628906 152 L 184 152 L 184 239.37109 A 96 96 0 0 1 96.628906 152 z M 200 152 L 287.37109 152 A 96 96 0 0 1 200 239.37109 L 200 152 z M 152 168 A 16 16 0 0 0 136 184 A 16 16 0 0 0 152 200 A 16 16 0 0 0 168 184 A 16 16 0 0 0 152 168 z M 232 168 A 16 16 0 0 0 216 184 A 16 16 0 0 0 232 200 A 16 16 0 0 0 248 184 A 16 16 0 0 0 232 168 z " />
+</svg>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="384" viewBox="0 0 384 384">
+    <rect width="384" height="384" fill="#ffffff"/>
+    <rect y="288" width="384" height="96" fill="#9f2525"/>
+    <text font-family="Gobold Bold" font-weight="bold" font-size="29" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">
+        <tspan x="192" y="320.05">Independent</tspan>
+        <tspan x="192" y="351.95">Fundamental Baptists</tspan>
+    </text>
+</svg>

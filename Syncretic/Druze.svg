@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="384"
+   height="384"
+   viewBox="0 0 384 384"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="Druze.svg"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="namedview2"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     showgrid="true"
+     inkscape:zoom="2.2057292"
+     inkscape:cx="192"
+     inkscape:cy="155.50413"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2">
+    <inkscape:grid
+       id="grid2"
+       units="px"
+       originx="0"
+       originy="0"
+       spacingx="1"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="16"
+       dotted="false"
+       gridanglex="30"
+       gridanglez="30"
+       visible="true" />
+  </sodipodi:namedview>
+  <rect
+     width="384"
+     height="384"
+     fill="#ffffff"
+     id="rect1" />
+  <rect
+     y="288"
+     width="384"
+     height="96"
+     fill="#269b91"
+     id="rect2" />
+  <text
+     font-family="Gobold Bold"
+     font-weight="bold"
+     font-size="48"
+     fill="#ffffff"
+     text-anchor="middle"
+     dominant-baseline="middle"
+     id="text2"><tspan
+       x="192"
+       y="336"
+       id="tspan2">Druze</tspan></text>
+  <path
+     id="path10"
+     style="color:#000000;fill:#269b91;fill-opacity:1;stroke-miterlimit:128;-inkscape-stroke:none"
+     d="M 192 16 L 160.22852 113.7832 L 57.414062 113.7832 L 140.5918 174.2168 L 108.82031 272 L 192 211.56641 L 275.17969 272 L 243.41016 174.2168 L 326.58594 113.7832 L 223.77148 113.78125 L 192 16 z M 192 41.890625 L 217.95898 121.78125 L 192 157.51172 L 301.96289 121.7832 L 234.00195 171.16016 L 192 157.51172 L 192 157.51367 L 259.95898 251.04883 L 192 201.67773 L 192 157.51367 L 124.03906 251.05273 L 149.99805 171.16016 L 191.99805 157.51172 L 82.037109 121.7832 L 166.04102 121.7832 L 191.99805 157.51172 L 192 157.51172 L 192 41.890625 z " />
+</svg>

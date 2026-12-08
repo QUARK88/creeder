@@ -1,0 +1,13 @@
+# Node.js dependencies
+node_modules/
+
+# Specific excluded assets
+Sahurism.svg
+Sahurism.png
+OG.png
+Religious Categories Tier List.png
+Religious Categories Tier List.svg
+
+# Windows system files
+Thumbs.db
+desktop.ini
