@@ -1,8 +1,54 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="384" height="384" viewBox="0 0 384 384">
-    <rect width="384" height="384" fill="#ffffff"/>
-    <rect y="288" width="384" height="96" fill="#288430"/>
-    <text font-family="Gobold Bold" font-weight="bold" font-size="48" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">
-        <tspan x="192" y="336">Alawism</tspan>
-    </text>
-</svg>
+<svg
+   width="384"
+   height="384"
+   viewBox="0 0 384 384"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="Alawism.svg"
+   xml:space="preserve"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs2" /><sodipodi:namedview
+     id="namedview2"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="0.84344289"
+     inkscape:cx="192.06991"
+     inkscape:cy="192.06991"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" /><rect
+     width="384"
+     height="384"
+     fill="#ffffff"
+     id="rect1" /><rect
+     y="288"
+     width="384"
+     height="96"
+     fill="#288430"
+     id="rect2" /><text
+     font-family="Gobold Bold"
+     font-weight="bold"
+     font-size="48"
+     fill="#ffffff"
+     text-anchor="middle"
+     dominant-baseline="middle"
+     id="text2"><tspan
+       x="192"
+       y="336"
+       id="tspan2">Alawism</tspan></text><path
+     id="Pt"
+     style="stroke-width:0.176667;fill:#288430;fill-opacity:1;stroke:none"
+     d="M 192,16 179.17836,86.049249 148.26475,38.41334 160.80412,97.311709 111.18697,63.186969 145.31171,112.80412 86.413341,100.26475 134.04925,131.17702 64.000001,144 l 70.050589,12.82164 -47.637249,30.91361 58.898369,-12.53937 -34.12474,49.61581 49.61715,-34.12473 -12.53937,58.8997 30.91361,-47.63725 L 192,272 l 12.82164,-70.05193 30.91361,47.63859 -12.53937,-58.89836 49.61581,34.12339 -34.12339,-49.61581 58.89836,12.53937 L 249.94807,156.82164 320,144 l -70.05059,-12.82164 47.63725,-30.91361 -58.8997,12.53937 34.12473,-49.617151 -49.61581,34.12474 12.53937,-58.898369 -30.91361,47.637249 z" /></svg>
