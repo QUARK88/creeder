@@ -1,8 +1,54 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="384" height="384" viewBox="0 0 384 384">
-    <rect width="384" height="384" fill="#ffffff"/>
-    <rect y="288" width="384" height="96" fill="#c3499a"/>
-    <text font-family="Gobold Bold" font-weight="bold" font-size="48" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">
-        <tspan x="192" y="336">Agni Yoga</tspan>
-    </text>
-</svg>
+<svg
+   width="384"
+   height="384"
+   viewBox="0 0 384 384"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="Agni Yoga.svg"
+   xml:space="preserve"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs2" /><sodipodi:namedview
+     id="namedview2"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="2.078125"
+     inkscape:cx="192"
+     inkscape:cy="192"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" /><rect
+     width="384"
+     height="384"
+     fill="#ffffff"
+     id="rect1" /><rect
+     y="288"
+     width="384"
+     height="96"
+     fill="#c3499a"
+     id="rect2" /><text
+     font-family="Gobold Bold"
+     font-weight="bold"
+     font-size="48"
+     fill="#ffffff"
+     text-anchor="middle"
+     dominant-baseline="middle"
+     id="text2"><tspan
+       x="192"
+       y="336"
+       id="tspan2">Agni Yoga</tspan></text><path
+     id="path1"
+     style="color:#000000;fill:#c3499a;stroke-width:1;stroke-miterlimit:10;-inkscape-stroke:none;fill-opacity:1"
+     d="M 192,16 C 121.45321,16 64.000005,73.453205 64.000005,144 64.000005,214.5468 121.45321,272 192,272 262.5468,272 320,214.5468 320,144 320,73.453205 262.5468,16 192,16 Z m 0,23.28196 c 57.97347,0 104.71804,46.744385 104.71804,104.71804 0,57.97364 -46.74456,104.71803 -104.71804,104.71803 C 134.02653,248.71803 87.281965,201.97364 87.281965,144 87.281965,86.026345 134.02653,39.28196 192,39.28196 Z m -1.49922,30.372245 c -9.39215,0.185 -17.85599,4.06934 -23.31617,10.05607 -5.82371,6.38553 -8.41968,14.538 -8.41968,22.497975 0,7.95997 2.59596,16.07824 8.41968,22.46394 5.82407,6.38553 15.04798,10.39431 25.19097,10.0559 9.61364,-0.32113 18.17329,-4.55192 23.58896,-10.80586 5.41549,-6.25394 7.90831,-14.04408 7.90831,-21.71398 0,-7.669895 -2.49282,-15.494095 -7.90831,-21.748025 -5.41567,-6.25393 -13.97532,-10.48523 -23.58896,-10.80602 -0.63354,-0.0174 -1.24789,-0.0122 -1.8748,0 z m -36.20137,62.721735 c -9.39233,0.185 -17.85617,4.06934 -23.31599,10.05606 -5.82407,6.38554 -8.45389,14.50399 -8.45389,22.46395 0,7.95997 2.62982,16.11226 8.45389,22.49797 5.82389,6.38554 15.04781,10.39432 25.19097,10.0559 9.61347,-0.32113 18.17311,-4.55192 23.58879,-10.80585 5.41549,-6.25394 7.87427,-14.07829 7.87427,-21.74802 0,-7.6699 -2.45878,-15.46004 -7.87427,-21.71415 -5.41567,-6.25377 -13.97532,-10.48507 -23.58879,-10.80586 -0.63354,-0.0174 -1.24964,-0.0122 -1.87498,0 z m 72.43678,0 c -9.396,0.185 -17.89003,4.06934 -23.35021,10.05606 -5.82389,6.38554 -8.41968,14.50399 -8.41968,22.46395 0,7.95997 2.59579,16.11226 8.41968,22.49797 5.82407,6.38554 15.08202,10.39432 25.22518,10.0559 9.61347,-0.32113 18.13909,-4.55192 23.55475,-10.80585 5.4155,-6.25394 7.90832,-14.07829 7.90832,-21.74802 0,-7.6699 -2.49282,-15.46004 -7.90832,-21.71415 -5.41566,-6.25377 -13.94128,-10.48507 -23.55475,-10.80586 -0.63354,-0.0174 -1.24789,-0.0122 -1.87497,0 z" /></svg>
