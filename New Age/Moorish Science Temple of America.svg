@@ -1,9 +1,73 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="384" height="384" viewBox="0 0 384 384">
-    <rect width="384" height="384" fill="#ffffff"/>
-    <rect y="288" width="384" height="96" fill="#5d3395"/>
-    <text font-family="Gobold Bold" font-weight="bold" font-size="29" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">
-        <tspan x="192" y="320.05">Moorish Science</tspan>
-        <tspan x="192" y="351.95">Temple of America</tspan>
-    </text>
-</svg>
+<svg
+   width="384"
+   height="384"
+   viewBox="0 0 384 384"
+   version="1.1"
+   id="svg3"
+   sodipodi:docname="Moorish Science Temple of America.svg"
+   xml:space="preserve"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs3" /><sodipodi:namedview
+     id="namedview3"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     showgrid="true"
+     inkscape:zoom="1.9348958"
+     inkscape:cx="191.74159"
+     inkscape:cy="191.74159"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg3"><inkscape:grid
+       id="grid3"
+       units="px"
+       originx="0"
+       originy="0"
+       spacingx="1"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="16"
+       dotted="false"
+       gridanglex="30"
+       gridanglez="30"
+       visible="true" /></sodipodi:namedview><rect
+     width="384"
+     height="384"
+     fill="#ffffff"
+     id="rect1" /><rect
+     y="288"
+     width="384"
+     height="96"
+     fill="#5d3395"
+     id="rect2" /><text
+     font-family="Gobold Bold"
+     font-weight="bold"
+     font-size="29"
+     fill="#ffffff"
+     text-anchor="middle"
+     dominant-baseline="middle"
+     id="text3"><tspan
+       x="192"
+       y="320.05"
+       id="tspan2">Moorish Science</tspan><tspan
+       x="192"
+       y="351.95"
+       id="tspan3">Temple of America</tspan></text><path
+     id="path4"
+     style="fill:#5d3395;stroke-width:16;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:128;paint-order:stroke fill markers"
+     d="M 200 16.28125 L 200 64.439453 A 80 80 0 0 1 271.56055 136 L 319.71875 136 A 128 128 0 0 0 200 16.28125 z M 184 16.572266 A 128 128 0 0 0 64.572266 136 L 112.69922 136 A 80 80 0 0 1 184 64.699219 L 184 16.572266 z M 225.07617 96 C 219.05273 96 216.58224 97.317586 215.60547 101.05273 C 213.93986 107.42206 211.02893 107.42206 202.93164 101.05273 C 196.16197 95.727697 181.01491 94.322924 174.53711 98.419922 C 172.21022 99.891548 169.67978 99.805282 167.73047 98.1875 C 166.02351 96.77085 162.00552 95.983473 158.80273 96.4375 C 153.46814 97.193751 152.91674 98.694745 152.23242 114.31641 L 151.48633 131.36914 L 160.27344 131.36914 C 166.84197 131.36914 169.46533 130.09327 170.66406 126.31641 C 172.70103 119.89856 177.46443 119.87408 183.23633 126.25195 C 185.71914 128.99543 190.0042 131.95418 192.75781 132.82812 C 197.22373 134.24556 196.38095 135.82227 184.95898 147.41992 C 171.71451 160.86812 164.34766 174.51578 164.34766 185.60352 C 164.34766 191.90874 164.63395 192 184.31055 192 L 204.27344 192 L 206.05664 176.62109 C 207.29334 165.96564 211.32275 154.33229 219.17578 138.73828 C 225.40935 126.36013 231.12093 111.67901 231.86719 106.11523 C 233.20756 96.122075 233.1254 96 225.07617 96 z M 64.572266 152 A 128 128 0 0 0 184 271.42773 L 184 223.30078 A 80 80 0 0 1 112.69922 152 L 64.572266 152 z M 271.30078 152 A 80 80 0 0 1 200 223.30078 L 200 271.42773 A 128 128 0 0 0 319.42773 152 L 271.30078 152 z " /></svg>
