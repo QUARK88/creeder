@@ -1,9 +1,57 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="384" height="384" viewBox="0 0 384 384">
-    <rect width="384" height="384" fill="#ffffff"/>
-    <rect y="288" width="384" height="96" fill="#9f2525"/>
-    <text font-family="Gobold Bold" font-weight="bold" font-size="29" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">
-        <tspan x="192" y="320.05">Religious Society</tspan>
-        <tspan x="192" y="351.95">of Friends</tspan>
-    </text>
-</svg>
+<svg
+   width="384"
+   height="384"
+   viewBox="0 0 384 384"
+   version="1.1"
+   id="svg3"
+   sodipodi:docname="Religious Society of Friends.svg"
+   xml:space="preserve"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs3" /><sodipodi:namedview
+     id="namedview3"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="2.078125"
+     inkscape:cx="192"
+     inkscape:cy="192"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg3" /><rect
+     width="384"
+     height="384"
+     fill="#ffffff"
+     id="rect1" /><rect
+     y="288"
+     width="384"
+     height="96"
+     fill="#9f2525"
+     id="rect2" /><text
+     font-family="Gobold Bold"
+     font-weight="bold"
+     font-size="29"
+     fill="#ffffff"
+     text-anchor="middle"
+     dominant-baseline="middle"
+     id="text3"><tspan
+       x="192"
+       y="320.05"
+       id="tspan2">Religious Society</tspan><tspan
+       x="192"
+       y="351.95"
+       id="tspan3">of Friends</tspan></text><path
+     id="path3"
+     style="color:#000000;fill:#9f2525;stroke-width:0.882759;-inkscape-stroke:none;fill-opacity:1"
+     d="M 192 16 L 170.55664 98.205078 L 118.73047 70.730469 L 146.20508 122.55664 L 64 144 L 146.20508 165.44336 L 118.73047 217.26953 L 170.55664 189.79492 L 192 272 L 213.44336 189.79492 L 265.26953 217.26953 L 237.79492 165.44336 L 320 144 L 237.79492 122.55664 L 265.26953 70.730469 L 213.44336 98.205078 L 192 16 z M 192 47.693359 L 206.18164 102.05469 L 192 109.57227 L 177.81836 102.05469 L 192 47.693359 z M 150.05469 129.81836 L 157.57227 144 L 150.05469 158.18164 L 95.693359 144 L 150.05469 129.81836 z M 233.94531 129.81836 L 288.30664 144 L 233.94531 158.18164 L 226.42773 144 L 233.94531 129.81836 z M 192 178.42773 L 206.18164 185.94531 L 192 240.30664 L 177.81836 185.94531 L 192 178.42773 z " /></svg>

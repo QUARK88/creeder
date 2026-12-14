@@ -1,8 +1,81 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="384" height="384" viewBox="0 0 384 384">
-    <rect width="384" height="384" fill="#ffffff"/>
-    <rect y="288" width="384" height="96" fill="#9f2525"/>
-    <text font-family="Gobold Bold" font-weight="bold" font-size="48" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">
-        <tspan x="192" y="336">Pentecostalism</tspan>
-    </text>
-</svg>
+<svg
+   width="384"
+   height="384"
+   viewBox="0 0 384 384"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="Pentecostalism.svg"
+   xml:space="preserve"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs2"><style
+   type="text/css"
+   id="style1">&#10;   <![CDATA[
+    .str0 {stroke:#F58634;stroke-width:0.5}
+    .fil0 {fill:url(#id0)}
+    .fil1 {fill:url(#id1)}
+   ]]>&#10;  </style><linearGradient
+   id="id0"
+   gradientUnits="userSpaceOnUse"
+   x1="132.172"
+   y1="4.9702"
+   x2="132.172"
+   y2="273.309">&#10;   <stop
+   offset="0"
+   style="stop-color:#FFF212"
+   id="stop1" />&#10;   <stop
+   offset="1"
+   style="stop-color:#ED3237"
+   id="stop2" />&#10;  </linearGradient><linearGradient
+   id="id1"
+   gradientUnits="userSpaceOnUse"
+   xlink:href="#id0"
+   x1="68.1086"
+   y1="80.4897"
+   x2="68.1086"
+   y2="295.151"
+   gradientTransform="matrix(3.7795276,0,0,3.7795276,-204.8723,-374.7238)">&#10;  </linearGradient>&#10;  &#10;  &#10;  &#10; </defs><sodipodi:namedview
+     id="namedview2"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="0.73425968"
+     inkscape:cx="192.03015"
+     inkscape:cy="192.03015"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" /><rect
+     width="384"
+     height="384"
+     fill="#ffffff"
+     id="rect1" /><rect
+     y="288"
+     width="384"
+     height="96"
+     fill="#9f2525"
+     id="rect2" /><text
+     font-family="Gobold Bold"
+     font-weight="bold"
+     font-size="48"
+     fill="#ffffff"
+     text-anchor="middle"
+     dominant-baseline="middle"
+     id="text2"><tspan
+       x="192"
+       y="336"
+       id="tspan2">Pentecostalism</tspan></text><path
+     id="path6"
+     style="color:#000000;clip-rule:evenodd;fill:#9f2525;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.500001;-inkscape-stroke:none;shape-rendering:geometricPrecision"
+     d="m 236.66805,16 -0.57711,0.20737 c -20.92479,7.52811 -35.93494,16.37452 -46.38901,26.21695 -34.00852,32.017635 -30.73288,86.35824 -4.15257,115.88386 23.9668,26.62293 26.43393,67.72814 14.06669,94.08368 l -0.0546,0.0205 v 0.15325 l 0.38019,0.085 -0.0837,0.12097 c 37.11689,-13.78371 56.21102,-35.46154 62.16885,-59.34332 5.95783,-23.88176 -1.21288,-49.93459 -16.50884,-72.48317 C 221.40599,85.400745 219.59,44.71629 236.35471,16.52707 Z m -76.50385,66.275015 -0.72901,0.40794 c -46.22716,25.873865 -48.88525,83.541035 -23.69021,108.615605 23.22055,23.10953 26.64674,54.22224 20.63138,80.31034 l -0.0318,0.008 v 0.1701 l 0.40385,0.0464 -0.12825,0.16643 c 25.89592,-6.76505 38.81113,-22.75363 42.01179,-41.79305 3.20066,-19.03941 -3.27689,-41.11042 -16.04269,-60.13507 -9.89228,-14.74217 -19.42029,-30.264 -24.56157,-45.22388 -5.14128,-14.95989 -5.89944,-29.334315 1.70314,-41.858525 z" /></svg>

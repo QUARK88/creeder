@@ -1,9 +1,57 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="384" height="384" viewBox="0 0 384 384">
-    <rect width="384" height="384" fill="#ffffff"/>
-    <rect y="288" width="384" height="96" fill="#9f2525"/>
-    <text font-family="Gobold Bold" font-weight="bold" font-size="29" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">
-        <tspan x="192" y="320.05">Non-denominational</tspan>
-        <tspan x="192" y="351.95">Christianity</tspan>
-    </text>
-</svg>
+<svg
+   width="384"
+   height="384"
+   viewBox="0 0 384 384"
+   version="1.1"
+   id="svg3"
+   sodipodi:docname="Non-denominational Christianity.svg"
+   xml:space="preserve"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs3" /><sodipodi:namedview
+     id="namedview3"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="0.84344289"
+     inkscape:cx="192.06991"
+     inkscape:cy="192.06991"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg3" /><rect
+     width="384"
+     height="384"
+     fill="#ffffff"
+     id="rect1" /><rect
+     y="288"
+     width="384"
+     height="96"
+     fill="#9f2525"
+     id="rect2" /><text
+     font-family="Gobold Bold"
+     font-weight="bold"
+     font-size="29"
+     fill="#ffffff"
+     text-anchor="middle"
+     dominant-baseline="middle"
+     id="text3"><tspan
+       x="192"
+       y="320.05"
+       id="tspan2">Non-denominational</tspan><tspan
+       x="192"
+       y="351.95"
+       id="tspan3">Christianity</tspan></text><path
+     id="a"
+     style="stroke-width:4.52261;fill:#9f2525;fill-opacity:1;stroke:none"
+     d="m 171.85167,57.307952 c -56.4323,-0.19793 -113.454722,24.89406 -155.851672,86.692988 88.105072,128.42433 239.366262,98.32558 317.241532,12.17257 10.30434,12.37014 18.91999,25.39341 25.38327,38.59319 L 368,184.59629 C 361.59203,170.24368 353.22082,156.64614 343.37605,144.00094 353.22082,131.35574 361.59203,117.7582 368,103.40559 L 358.6248,93.235182 C 352.16152,106.43496 343.54587,119.45823 333.24153,131.82837 292.84054,87.132952 232.69129,57.521342 171.85167,57.307952 Z m -12.41701,13.14653 c 16.49639,-0.26201 33.08717,1.88144 49.36937,6.02938 43.30585,11.04012 83.6683,36.483668 113.45965,67.517078 -29.79135,31.03341 -70.1538,56.47696 -113.45965,67.51708 C 145.07303,227.75367 76.629048,213.2452 27.595068,144.00094 64.101698,92.447412 111.36165,71.218022 159.43466,70.454482 Z" /></svg>

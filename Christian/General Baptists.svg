@@ -1,8 +1,78 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="384" height="384" viewBox="0 0 384 384">
-    <rect width="384" height="384" fill="#ffffff"/>
-    <rect y="288" width="384" height="96" fill="#9f2525"/>
-    <text font-family="Gobold Bold" font-weight="bold" font-size="45" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">
-        <tspan x="192" y="336">General Baptists</tspan>
-    </text>
+<svg
+   width="384"
+   height="384"
+   viewBox="0 0 384 384"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="General Baptists.svg"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="namedview2"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     showgrid="true"
+     inkscape:zoom="2.078125"
+     inkscape:cx="192"
+     inkscape:cy="192"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2">
+    <inkscape:grid
+       id="grid2"
+       units="px"
+       originx="0"
+       originy="0"
+       spacingx="1"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="16"
+       dotted="false"
+       gridanglex="30"
+       gridanglez="30"
+       visible="true" />
+  </sodipodi:namedview>
+  <rect
+     width="384"
+     height="384"
+     fill="#ffffff"
+     id="rect1" />
+  <rect
+     y="288"
+     width="384"
+     height="96"
+     fill="#9f2525"
+     id="rect2" />
+  <text
+     font-family="Gobold Bold"
+     font-weight="bold"
+     font-size="45"
+     fill="#ffffff"
+     text-anchor="middle"
+     dominant-baseline="middle"
+     id="text2"><tspan
+       x="192"
+       y="336"
+       id="tspan2">General Baptists</tspan></text>
+  <path
+     id="rect3"
+     style="fill:#9f2525;stroke-width:16;stroke-miterlimit:128"
+     d="M 160 16 L 160 80 L 96 80 L 96 144 L 160 144 L 160 272 L 224 272 L 224 144 L 288 144 L 288 80 L 224 80 L 224 16 L 160 16 z M 176 32 L 208 32 L 208 96 L 272 96 L 272 128 L 208 128 L 208 256 L 176 256 L 176 128 L 112 128 L 112 96 L 176 96 L 176 32 z " />
 </svg>
