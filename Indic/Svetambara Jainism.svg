@@ -1,8 +1,55 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="384" height="384" viewBox="0 0 384 384">
-    <rect width="384" height="384" fill="#ffffff"/>
-    <rect y="288" width="384" height="96" fill="#cc6e10"/>
-    <text font-family="Gobold Bold" font-weight="bold" font-size="38" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">
-        <tspan x="192" y="336">Svetambara Jainism</tspan>
-    </text>
-</svg>
+<svg
+   width="384"
+   height="384"
+   viewBox="0 0 384 384"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="Svetambara Jainism.svg"
+   xml:space="preserve"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs2" /><sodipodi:namedview
+     id="namedview2"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="1.1928084"
+     inkscape:cx="191.98389"
+     inkscape:cy="191.98389"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" /><rect
+     width="384"
+     height="384"
+     fill="#ffffff"
+     id="rect1" /><rect
+     y="288"
+     width="384"
+     height="96"
+     fill="#cc6e10"
+     id="rect2"
+     style="stroke:none" /><text
+     font-family="Gobold Bold"
+     font-weight="bold"
+     font-size="38"
+     fill="#ffffff"
+     text-anchor="middle"
+     dominant-baseline="middle"
+     id="text2"><tspan
+       x="192"
+       y="336"
+       id="tspan2">Svetambara Jainism</tspan></text><path
+     id="path2"
+     style="color:#000000;fill:#cc6e10;stroke-width:1;-inkscape-stroke:none;fill-opacity:1"
+     d="m 154.25922,16 -52.51872,52.52014 33.64893,33.64893 22.96185,22.96185 14.77773,14.77914 14.78055,-14.78056 -14.77914,-14.77773 -20.91652,-20.91652 -2.04532,-2.04533 -18.86979,-18.86978 22.96043,-22.96185 18.86979,18.86979 14.77914,-14.777733 z m 75.48057,0 -33.64894,33.650347 -22.96043,22.960433 h -10e-4 l -14.77914,14.77914 14.78055,14.77915 14.77773,-14.77915 12.07136,-12.06994 10.89049,-10.89049 18.86979,-18.8712 22.96185,22.96185 -18.8712,18.86978 14.77914,14.77915 33.65035,-33.64893 z M 210.87,72.61078 196.09085,87.38992 210.87,102.16907 l 22.96184,22.96185 14.77915,14.77914 14.77773,-14.78056 -14.77773,-14.77773 -22.96184,-22.96185 z M 78.778652,91.48057 26.259928,144.00071 78.778652,196.51943 112.429,162.87049 l 22.96043,-22.96184 14.77915,-14.77773 -9.88054,-9.88196 -4.89861,-4.8986 -14.78056,14.77914 0.001,0.001 -22.960428,22.96043 h -0.0014 L 78.778653,166.96117 55.81822,144.00074 78.778653,121.03889 97.649855,139.90868 112.42759,125.12953 Z m 226.441708,0 -33.65035,33.64893 10e-4,0.001 -22.96185,22.96043 -14.77915,14.77914 14.77915,14.77915 14.77914,-14.77915 22.96185,-22.96184 18.86979,-18.86979 22.96184,22.96185 -22.96184,22.96043 -18.86979,-18.86979 -14.77914,14.77914 33.64893,33.64894 52.52013,-52.51872 z M 210.87,110.35036 196.09085,125.1295 v 0.001 l -20.91511,20.91511 -2.04532,2.04532 h -10e-4 l -14.77773,14.77773 -0.001,0.001 14.77914,14.77915 14.77915,-14.77915 22.96184,-22.96185 14.77915,-14.77914 z m -75.48057,37.74099 -14.77914,14.77914 14.77914,14.77915 22.96185,22.96044 v 10e-4 l 14.77773,14.77773 14.78055,-14.77773 -14.77914,-14.77914 -22.96184,-22.96185 z m 75.48057,0 -14.77915,14.77914 v 0.001 l 14.77915,14.77774 22.96184,22.96043 -0.001,0.001 18.8712,18.86979 -22.96185,22.96043 -18.86979,-18.86979 -14.77915,14.77915 33.64894,33.64893 52.52014,-52.51872 -33.65034,-33.64894 -22.96044,-22.96184 -14.77774,-14.77915 z M 135.38943,185.83093 101.7405,219.48128 154.25922,272 187.90815,238.35106 210.87,215.38922 l 14.77915,-14.77914 -7.39028,-7.38887 -7.38887,-7.39028 -14.77915,14.77915 -22.96043,22.96184 -18.8712,18.86979 -22.96043,-22.96043 18.86979,-18.8712 z" /></svg>
