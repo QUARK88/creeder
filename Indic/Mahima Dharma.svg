@@ -1,8 +1,54 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="384" height="384" viewBox="0 0 384 384">
-    <rect width="384" height="384" fill="#ffffff"/>
-    <rect y="288" width="384" height="96" fill="#cc6e10"/>
-    <text font-family="Gobold Bold" font-weight="bold" font-size="48" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">
-        <tspan x="192" y="336">Mahima Dharma</tspan>
-    </text>
-</svg>
+<svg
+   width="384"
+   height="384"
+   viewBox="0 0 384 384"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="Mahima Dharma.svg"
+   xml:space="preserve"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs2" /><sodipodi:namedview
+     id="namedview2"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="2.078125"
+     inkscape:cx="192"
+     inkscape:cy="192"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" /><rect
+     width="384"
+     height="384"
+     fill="#ffffff"
+     id="rect1" /><rect
+     y="288"
+     width="384"
+     height="96"
+     fill="#cc6e10"
+     id="rect2" /><text
+     font-family="Gobold Bold"
+     font-weight="bold"
+     font-size="48"
+     fill="#ffffff"
+     text-anchor="middle"
+     dominant-baseline="middle"
+     id="text2"><tspan
+       x="192"
+       y="336"
+       id="tspan2">Mahima Dharma</tspan></text><path
+     style="fill:#cc6e10;stroke-width:1;fill-opacity:1"
+     d="m 179.47649,271.84605 c -27.8093,-2.75325 -48.08928,-10.73841 -63.09588,-24.84374 -8.60985,-8.09276 -16.910005,-21.69771 -20.641265,-33.83349 -1.24277,-4.04208 -3.67932,-16.93633 -3.70283,-19.59543 -0.0104,-1.17601 21.611295,-6.67748 36.736975,-9.34743 7.52917,-1.32903 28.55456,-3.79135 42.00786,-4.91961 l 4.89914,-0.41086 -3.15697,-4.54071 c -9.04507,-13.0096 -13.81103,-29.50687 -13.8367,-47.89544 -0.0342,-24.53116 10.9295,-55.20699 29.94,-83.770165 6.11949,-9.194499 20.68032,-27.36331 21.37375,-26.669879 0.14851,0.148508 -0.59772,2.572596 -1.65828,5.386861 -1.61559,4.287115 -1.92666,6.308415 -1.91829,12.465106 0.0118,8.690035 1.05399,13.304826 10.0737,44.606827 7.02258,24.37119 7.61219,27.04651 8.55017,38.79593 1.7104,21.42493 -3.93781,45.91673 -13.54758,58.74514 -1.04276,1.39202 -1.89593,2.79738 -1.89593,3.12301 0,0.32564 1.81567,0.59206 4.03483,0.59206 15.06526,0 50.04879,5.65524 71.49785,11.55793 l 6.82645,1.87861 -0.44586,3.38559 c -2.94565,22.36791 -13.14112,41.82096 -28.23684,53.87614 -17.91772,14.30879 -38.59123,20.83597 -68.00554,21.47117 -6.87062,0.14836 -13.98006,0.12243 -15.79876,-0.0576 z m 4.12725,-77.599 c -0.99731,-1.71766 -2.03987,-4.36193 -2.31677,-5.87618 l -0.50347,-2.75317 -4.87876,0.36986 c -18.33915,1.39028 -25.18607,2.06253 -34.27179,3.36489 -15.7083,2.25164 -15.90337,2.37151 -6.18313,3.79921 11.55416,1.69707 34.11756,3.71222 45.711,4.08247 l 4.25623,0.13593 z m 49.88247,1.31459 c 14.21045,-1.50401 23.24246,-2.75004 22.84137,-3.15112 -1.25179,-1.25179 -28.75832,-4.93592 -44.94418,-6.01967 -8.67852,-0.58109 -10.86907,-0.51131 -13.59428,0.43307 -1.81772,0.6299 -4.46247,0.96559 -6.00429,0.7621 -1.59052,-0.20991 -2.7556,-0.0528 -2.7556,0.37156 0,1.51545 2.43933,4.71691 5.39439,7.07979 l 3.05611,2.44367 12.85945,-0.41529 c 7.07271,-0.22842 17.48886,-0.90526 23.14703,-1.50411 z"
+     id="path2" /></svg>
