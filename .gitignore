@@ -1,6 +1,9 @@
 # Node.js dependencies
 node_modules/
 
+# Tiermaker folder
+all/
+
 # Specific excluded assets
 Sahurism.svg
 Sahurism.png
