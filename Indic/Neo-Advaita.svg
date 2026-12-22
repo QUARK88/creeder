@@ -7,13 +7,12 @@
    id="svg2"
    sodipodi:docname="Neo-Advaita.svg"
    inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xml:space="preserve"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
-  <defs
-     id="defs2" />
-  <sodipodi:namedview
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs2" /><sodipodi:namedview
      id="namedview2"
      pagecolor="#505050"
      bordercolor="#eeeeee"
@@ -24,43 +23,23 @@
      inkscape:deskcolor="#505050"
      showgrid="true"
      inkscape:zoom="2.078125"
-     inkscape:cx="192"
+     inkscape:cx="192.2406"
      inkscape:cy="192"
      inkscape:window-width="1920"
      inkscape:window-height="1017"
      inkscape:window-x="-8"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
-     inkscape:current-layer="svg2">
-    <inkscape:grid
-       id="grid2"
-       units="px"
-       originx="0"
-       originy="0"
-       spacingx="1"
-       spacingy="1"
-       empcolor="#0099e5"
-       empopacity="0.30196078"
-       color="#0099e5"
-       opacity="0.14901961"
-       empspacing="16"
-       dotted="false"
-       gridanglex="30"
-       gridanglez="30"
-       visible="true" />
-  </sodipodi:namedview>
-  <rect
+     inkscape:current-layer="svg2" /><rect
      width="384"
      height="384"
      fill="#ffffff"
-     id="rect1" />
-  <rect
+     id="rect1" /><rect
      y="288"
      width="384"
      height="96"
      fill="#cc6e10"
-     id="rect2" />
-  <text
+     id="rect2" /><text
      font-family="Gobold Bold"
      font-weight="bold"
      font-size="48"
@@ -70,9 +49,7 @@
      id="text2"><tspan
        x="192"
        y="336"
-       id="tspan2">Neo-Advaita</tspan></text>
-  <path
-     id="path2"
-     style="fill:#cc6e10;stroke-width:3;stroke-linecap:round;stroke-miterlimit:128"
-     d="M 192 16 A 128 128 0 0 0 64 144 A 128 128 0 0 0 192 272 A 128 128 0 0 0 320 144 A 128 128 0 0 0 192 16 z M 192 32 A 112 112 0 0 1 304 144 A 112 112 0 0 1 192 256 A 112 112 0 0 1 80 144 A 112 112 0 0 1 192 32 z M 192 128 A 16 16 0 0 0 176 144 A 16 16 0 0 0 192 160 A 16 16 0 0 0 208 144 A 16 16 0 0 0 192 128 z " />
-</svg>
+       id="tspan2">Neo-Advaita</tspan></text><path
+     d="m 192,16 -12.30469,32.812501 c -4.76212,0.609757 -9.41322,1.565545 -13.93066,2.84668 l -16.625,-11.13379 -3.88281,19.626949 c -3.69546,2.0646 -7.25022,4.3508 -10.62403,6.86915 L 80.000001,32 115.02149,86.63281 c -2.51835,3.37381 -4.80455,6.92857 -6.86915,10.62403 l -19.626948,3.88281 11.133789,16.625 c -1.281135,4.51744 -2.236922,9.16854 -2.846679,13.93066 L 64.000001,144 96.812502,156.30469 c 0.609758,4.76213 1.565544,9.41323 2.846679,13.93067 l -11.133789,16.625 19.626948,3.88281 c 2.0646,3.69546 4.3508,7.25022 6.86915,10.62403 l -35.021489,54.63281 54.632809,-35.02148 c 3.37381,2.51834 6.92857,4.80454 10.62403,6.86914 l 3.88281,19.62695 16.625,-11.13378 c 4.51744,1.28112 9.16854,2.23691 13.93066,2.84666 L 192,272 204.30469,239.1875 c 4.76213,-0.60975 9.41323,-1.56554 13.93067,-2.84666 l 16.625,11.13378 3.88281,-19.62695 c 3.69546,-2.0646 7.25022,-4.3508 10.62403,-6.86914 l 54.63282,35.02148 -35.02149,-54.63281 c 2.51834,-3.37381 4.80454,-6.92857 6.86914,-10.62403 l 19.62695,-3.88281 -11.13378,-16.625 c 1.28112,-4.51744 2.23691,-9.16854 2.84666,-13.93066 L 320,144.00001 287.1875,131.69531 c -0.60975,-4.76212 -1.56554,-9.41322 -2.84666,-13.93066 l 11.13378,-16.625 -19.62695,-3.88281 c -2.0646,-3.69546 -4.3508,-7.25022 -6.86914,-10.62403 L 304.00002,32 249.3672,67.02149 c -3.37381,-2.51835 -6.92857,-4.80455 -10.62403,-6.86915 l -3.88281,-19.626949 -16.625,11.13379 c -4.51744,-1.281135 -9.16854,-2.236921 -13.93067,-2.84668 z m 0,48 c 44.18275,0 80.00002,35.81726 80.00002,80 0,44.18275 -35.81727,80.00002 -80.00001,80.00002 C 147.81726,224.00002 112,188.18275 112,144.00001 112,99.81727 147.81727,64 192,64 Z m 0,24 a 56.000002,56.000002 0 0 0 -56,56 56.000002,56.000002 0 0 0 56,56.00001 A 56.000002,56.000002 0 0 0 248.00001,144 56.000002,56.000002 0 0 0 192,88 Z"
+     style="fill:#cc6e10;fill-opacity:1;stroke-width:64;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:128"
+     id="path1" /></svg>
